@@ -1,0 +1,13 @@
+🎵 Python GUI Music Player (Modular Architecture)
+
+Built a full-featured desktop music player using Python, Tkinter, and pygame
+
+Implemented modular architecture with separate modules: UI, audio engine, playlist system, metadata parser
+
+Added album art extraction using mutagen + PIL
+
+Implemented seek bar, volume control, play/pause/resume/next/previous functionality
+
+OOP-based design with scalable structure for additional features
+
+Designed interactive and modern GUI
